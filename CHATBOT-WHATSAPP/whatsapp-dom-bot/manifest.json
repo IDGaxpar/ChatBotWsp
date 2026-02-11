@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "WhatsApp DOM Bot",
+  "version": "1.0",
+  "description": "Bot de WhatsApp leyendo el DOM (sin API)",
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "https://web.whatsapp.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
